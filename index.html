@@ -4,278 +4,127 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>KAM FC | 2026</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&family=Vazirmatn:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<title>KAM FC | OFFICIAL 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800;900&family=Vazirmatn:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 
 <style>
-:root{
- --blue:#008cff;
- --cyan:#00e5ff;
- --dark:#030712;
- --silver:#eaf5ff;
-}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{
- background:#030712;
- color:white;
+ background:#030712;color:white;
  font-family:Vazirmatn,sans-serif;
  overflow-x:hidden;
 }
+:root{--blue:#008cff;--cyan:#00e5ff}
 body:before{
- content:"";
- position:fixed;
- inset:0;
- background:
- radial-gradient(circle at 20% 20%,#0055aa30,transparent 35%),
- radial-gradient(circle at 80% 80%,#007bff20,transparent 35%);
- pointer-events:none;
- z-index:-1;
+ content:"";position:fixed;inset:0;z-index:-1;
+ background:radial-gradient(circle at 20% 20%,#0055aa40,transparent 35%),
+ radial-gradient(circle at 80% 80%,#007bff25,transparent 35%);
 }
 header{
- position:sticky;
- top:0;
- z-index:100;
- background:#030712eF;
- backdrop-filter:blur(15px);
- border-bottom:1px solid #008cff66;
- padding:18px 5%;
- display:flex;
- justify-content:space-between;
- align-items:center;
+ position:sticky;top:0;z-index:10;
+ background:#030712ee;backdrop-filter:blur(15px);
+ border-bottom:1px solid #087cff66;
+ padding:18px 5%;display:flex;
+ justify-content:space-between;align-items:center;
 }
-.logo{
- font-family:Orbitron;
- font-size:30px;
- font-weight:900;
- color:white;
- text-shadow:0 0 15px var(--blue);
- animation:glow 2s infinite alternate;
-}
+.logo{font:900 28px Orbitron;color:white;text-shadow:0 0 20px var(--blue)}
 .logo span{color:var(--cyan)}
-nav{display:flex;gap:22px}
-nav a{
- color:#d5eaff;
- text-decoration:none;
- font-size:13px;
- transition:.3s;
-}
+nav{display:flex;gap:20px}
+nav a{color:#d5eaff;text-decoration:none;font-size:13px;transition:.3s}
 nav a:hover{color:var(--cyan)}
 .hero{
- min-height:85vh;
- display:flex;
- flex-direction:column;
- align-items:center;
- justify-content:center;
- text-align:center;
- padding:70px 15px;
+ min-height:85vh;display:flex;flex-direction:column;
+ align-items:center;justify-content:center;text-align:center;padding:50px 15px;
 }
-.badge{
- color:var(--cyan);
- letter-spacing:6px;
- font:700 13px Orbitron;
- animation:fade 2s infinite alternate;
-}
+.badge{color:var(--cyan);font:700 12px Orbitron;letter-spacing:5px}
 .hero h1{
- font:900 clamp(65px,15vw,150px)/1.2 Orbitron;
- margin:20px 0;
+ font:900 clamp(65px,15vw,145px) Orbitron;margin:25px 0;
  background:linear-gradient(90deg,#fff,#00aaff,#fff);
- background-size:200%;
- background-clip:text;
- -webkit-background-clip:text;
- color:transparent;
+ background-size:200%;background-clip:text;
+ -webkit-background-clip:text;color:transparent;
  animation:shine 4s linear infinite;
  filter:drop-shadow(0 0 20px #008cff88);
 }
-.hero h2{
- font-size:22px;
- color:#a9dfff;
- letter-spacing:4px;
-}
-.hero p{
- color:#9cb7d4;
- margin-top:25px;
- line-height:2;
-}
+.hero h2{color:#a9dfff;letter-spacing:4px}
+.hero p{color:#9cb7d4;margin-top:25px;line-height:2}
 .btn{
- display:inline-block;
- margin-top:35px;
- padding:14px 35px;
+ display:inline-block;margin-top:30px;padding:14px 32px;
  background:linear-gradient(90deg,#0066ff,#00cfff);
- border-radius:8px;
- color:white;
- font-weight:900;
- text-decoration:none;
- box-shadow:0 0 25px #008cff66;
+ border-radius:8px;color:white;font-weight:900;
+ text-decoration:none;box-shadow:0 0 25px #008cff66;
  transition:.3s;
 }
-.btn:hover{transform:scale(1.08);box-shadow:0 0 45px #00bfff}
-section{
- padding:85px 6%;
-}
-.title{
- text-align:center;
- margin-bottom:45px;
-}
-.title small{
- color:var(--cyan);
- font:700 11px Orbitron;
- letter-spacing:4px;
-}
-.title h2{
- font-size:32px;
- margin-top:12px;
- text-shadow:0 0 15px #008cff;
-}
+.btn:hover{transform:scale(1.08);box-shadow:0 0 40px #00bfff}
+section{padding:80px 6%}
+.title{text-align:center;margin-bottom:40px}
+.title small{color:var(--cyan);font:700 11px Orbitron;letter-spacing:4px}
+.title h2{font-size:30px;margin-top:12px;text-shadow:0 0 15px #008cff}
 .title h2:after{
- content:"";
- display:block;
- width:90px;
- height:3px;
- background:var(--cyan);
- margin:15px auto;
- box-shadow:0 0 15px var(--cyan);
+ content:"";display:block;width:90px;height:3px;
+ background:var(--cyan);margin:15px auto;box-shadow:0 0 15px var(--cyan);
 }
+.stats{
+ display:grid;grid-template-columns:repeat(3,1fr);
+ gap:15px;width:min(750px,95%);margin-top:45px;
+}
+.stat{
+ background:linear-gradient(145deg,#102440,#070d19);
+ border:1px solid #087cff66;border-radius:14px;
+ padding:23px 10px;transition:.3s;
+}
+.stat:hover{transform:translateY(-8px);box-shadow:0 0 25px #008cff66}
+.stat b{display:block;font:900 clamp(20px,4vw,32px) Orbitron;color:var(--cyan)}
+.stat span{font-size:12px;color:#a9c5e4}
 .players{
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
- gap:20px;
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;
 }
 .card{
  background:linear-gradient(145deg,#102440,#070d19);
- border:1px solid #087cff55;
- border-radius:15px;
- padding:25px 18px;
- text-align:center;
- position:relative;
- overflow:hidden;
- transition:.4s;
- animation:rise .8s both;
+ border:1px solid #087cff55;border-radius:15px;
+ padding:23px 15px;text-align:center;
+ transition:.4s;animation:rise .8s both;
+ position:relative;overflow:hidden;
 }
-.card:before{
- content:"";
- position:absolute;
- width:150%;
- height:2px;
- background:linear-gradient(90deg,transparent,var(--cyan),transparent);
- top:0;
- right:-150%;
- animation:scan 4s infinite;
-}
-.card:hover{
- transform:translateY(-10px) scale(1.025);
- border-color:var(--cyan);
- box-shadow:0 0 30px #008cff55;
-}
-.number{
- font:900 45px Orbitron;
- color:#159cff;
- text-shadow:0 0 20px #008cff;
-}
-.card h3{
- font-size:17px;
- margin:15px 0 10px;
-}
+.card:hover{transform:translateY(-9px);border-color:var(--cyan);box-shadow:0 0 30px #008cff55}
+.number{font:900 43px Orbitron;color:#159cff;text-shadow:0 0 20px #008cff}
+.card h3{font-size:16px;margin:14px 0}
 .position{
- display:inline-block;
- padding:5px 16px;
- background:#008cff22;
- border:1px solid #008cff88;
- border-radius:30px;
- color:#8edaff;
- font-size:12px;
+ display:inline-block;padding:5px 15px;
+ background:#008cff22;border:1px solid #008cff88;
+ border-radius:30px;color:#8edaff;font-size:12px;
 }
-.captain{
- color:#ffd76a;
- font-size:12px;
- margin-top:12px;
+.captain{color:#ffd76a;font-size:12px;margin-top:12px}
+.coach-box,.kits{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;
 }
-.coach-box{
- max-width:900px;
- margin:auto;
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
- gap:25px;
+.coach,.kit{
+ background:linear-gradient(140deg,#102440,#040b16);
+ border:1px solid #168cff;border-radius:17px;
+ padding:35px 20px;text-align:center;transition:.4s;
 }
-.coach{
- padding:40px 20px;
- text-align:center;
- background:linear-gradient(140deg,#0d2340,#040b16);
- border:1px solid #168cff;
- border-radius:18px;
- transition:.4s;
-}
-.coach:hover{
- box-shadow:0 0 35px #008cff88;
- transform:scale(1.04);
-}
-.coach .symbol{
- font-size:45px;
- color:var(--cyan);
- margin-bottom:20px;
- text-shadow:0 0 20px var(--blue);
-}
-.coach h3{font-size:20px;margin:15px 0}
-.coach p{color:#00cfff;font-size:12px}
-.kits{
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
- gap:20px;
-}
-.kit{
- background:#0b1729;
- border:1px solid #147fff66;
- padding:30px;
- border-radius:15px;
- text-align:center;
- transition:.3s;
-}
-.kit:hover{
- transform:translateY(-8px);
- box-shadow:0 0 30px #008cff66;
-}
-.kit h3{color:var(--cyan);margin-bottom:10px}
+.coach:hover,.kit:hover{transform:scale(1.04);box-shadow:0 0 30px #008cff88}
+.symbol{font-size:42px;color:var(--cyan);margin-bottom:18px}
+.coach h3{font-size:19px;margin:15px 0}
+.coach p{color:var(--cyan);font:700 11px Orbitron}
+.kit h3{color:var(--cyan);font:800 19px Orbitron;margin-bottom:14px}
 .kit p{color:#b4c9e2;font-size:13px;line-height:2}
 footer{
- text-align:center;
- padding:55px 15px;
- border-top:1px solid #087cff66;
- background:#050b16;
+ text-align:center;padding:50px 15px;
+ border-top:1px solid #087cff66;background:#050b16;
 }
-footer h2{
- font:900 35px Orbitron;
- color:#00aaff;
- text-shadow:0 0 20px #008cff;
-}
+footer h2{font:900 38px Orbitron;color:#00aaff;text-shadow:0 0 20px #008cff}
 footer p{color:#8199b6;margin-top:15px;font-size:12px}
-@keyframes glow{
- from{text-shadow:0 0 5px #008cff}
- to{text-shadow:0 0 25px #00d9ff}
-}
-@keyframes shine{
- 0%{background-position:0%}
- 100%{background-position:200%}
-}
-@keyframes fade{
- from{opacity:.5}
- to{opacity:1}
-}
-@keyframes rise{
- from{opacity:0;transform:translateY(35px)}
- to{opacity:1;transform:translateY(0)}
-}
-@keyframes scan{
- 0%{right:-150%}
- 60%,100%{right:150%}
-}
+@keyframes shine{0%{background-position:0}100%{background-position:200%}}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:600px){
  header{padding:15px 4%}
- nav{gap:10px}
+ nav{gap:9px}
  nav a{font-size:10px}
- .hero h2{font-size:16px}
- section{padding:65px 5%}
- .title h2{font-size:25px}
+ section{padding:60px 5%}
+ .stats{gap:7px}
+ .stat{padding:15px 5px}
+ .title h2{font-size:24px}
 }
 </style>
 </head>
@@ -289,6 +138,7 @@ footer p{color:#8199b6;margin-top:15px;font-size:12px}
   <a href="#players">بازیکنان</a>
   <a href="#staff">کادر فنی</a>
   <a href="#kits">کیت‌ها</a>
+  <a href="#fans">طرفداران</a>
  </nav>
 </header>
 
@@ -298,87 +148,54 @@ footer p{color:#8199b6;margin-top:15px;font-size:12px}
  <div class="badge">ESTABLISHED 2026</div>
  <h1>KAM FC</h1>
  <h2>THE POWER OF UNITY</h2>
- <p>
- یک تیم، یک رؤیا، یک قهرمانی<br>
- با قدرت، اتحاد و افتخار به سوی پیروزی
- </p>
+ <p>یک تیم، یک رؤیا، یک قهرمانی<br>با قدرت و اتحاد به سوی پیروزی</p>
  <a class="btn" href="#players">ENTER THE SQUAD</a>
+
+ <div class="stats">
+  <div class="stat">
+   <b>14</b>
+   <span>PLAYERS</span>
+  </div>
+  <div class="stat">
+   <b>2026</b>
+   <span>ESTABLISHED</span>
+  </div>
+  <div class="stat" id="fans">
+   <b>1,000,000</b>
+   <span>FANS WORLDWIDE</span>
+  </div>
+ </div>
 </div>
 
 <section id="players">
  <div class="title">
   <small>OFFICIAL SQUAD 2026</small>
-  <h2>بازیکنان تیم</h2>
+  <h2>بازیکنان اصلی</h2>
  </div>
 
  <div class="players">
 
- <div class="card">
-  <div class="number">20</div>
-  <h3>امیر حسین جبارفر</h3>
-  <span class="position">نوک</span>
-  <div class="captain">★ CAPTAIN ★</div>
- </div>
+ <div class="card"><div class="number">20</div><h3>امیر حسین جبارفر</h3><span class="position">نوک</span><div class="captain">★ CAPTAIN ★</div></div>
 
- <div class="card">
-  <div class="number">09</div>
-  <h3>مهرو تراب زاده</h3>
-  <span class="position">هافبک</span>
- </div>
+ <div class="card"><div class="number">09</div><h3>مهرو تراب زاده</h3><span class="position">هافبک</span></div>
 
- <div class="card">
-  <div class="number">08</div>
-  <h3>مهدی جبارفر</h3>
-  <span class="position">نوک</span>
- </div>
+ <div class="card"><div class="number">08</div><h3>مهدی جبارفر</h3><span class="position">نوک</span></div>
 
- <div class="card">
-  <div class="number">01</div>
-  <h3>فرشته فعلی</h3>
-  <span class="position">دروازه‌بان</span>
- </div>
+ <div class="card"><div class="number">01</div><h3>فرشته فعلی</h3><span class="position">دروازه‌بان</span></div>
 
- <div class="card">
-  <div class="number">05</div>
-  <h3>علی رضا فعلی</h3>
-  <span class="position">مهاجم</span>
- </div>
+ <div class="card"><div class="number">05</div><h3>علی رضا فعلی</h3><span class="position">مهاجم</span></div>
 
- <div class="card">
-  <div class="number">06</div>
-  <h3>فریبا</h3>
-  <span class="position">هافبک</span>
- </div>
+ <div class="card"><div class="number">06</div><h3>فریبا</h3><span class="position">هافبک</span></div>
 
- <div class="card">
-  <div class="number">02</div>
-  <h3>شهاب تراب زاده</h3>
-  <span class="position">مدافع</span>
- </div>
+ <div class="card"><div class="number">02</div><h3>شهاب تراب زاده</h3><span class="position">مدافع</span></div>
 
- <div class="card">
-  <div class="number">11</div>
-  <h3>الهام تراب زاده</h3>
-  <span class="position">مدافع</span>
- </div>
+ <div class="card"><div class="number">11</div><h3>الهام تراب زاده</h3><span class="position">مدافع</span></div>
 
- <div class="card">
-  <div class="number">04</div>
-  <h3>شاهین تراب زاده</h3>
-  <span class="position">مدافع</span>
- </div>
+ <div class="card"><div class="number">04</div><h3>شاهین تراب زاده</h3><span class="position">مدافع</span></div>
 
- <div class="card">
-  <div class="number">07</div>
-  <h3>Cristiano Ronaldo</h3>
-  <span class="position">نوک</span>
- </div>
+ <div class="card"><div class="number">07</div><h3>Cristiano Ronaldo</h3><span class="position">نوک</span></div>
 
- <div class="card">
-  <div class="number">10</div>
-  <h3>Lionel Messi</h3>
-  <span class="position">نوک</span>
- </div>
+ <div class="card"><div class="number">10</div><h3>Lionel Messi</h3><span class="position">نوک</span></div>
 
  </div>
 </section>
@@ -388,26 +205,13 @@ footer p{color:#8199b6;margin-top:15px;font-size:12px}
   <small>BENCH PLAYERS</small>
   <h2>بازیکنان ذخیره</h2>
  </div>
-
  <div class="players">
 
- <div class="card">
-  <div class="number">21</div>
-  <h3>صدف موسی</h3>
-  <span class="position">هافبک</span>
- </div>
+ <div class="card"><div class="number">21</div><h3>صدف موسی</h3><span class="position">هافبک</span></div>
 
- <div class="card">
-  <div class="number">10</div>
-  <h3>Neymar Jr.</h3>
-  <span class="position">نوک</span>
- </div>
+ <div class="card"><div class="number">10</div><h3>Neymar Jr.</h3><span class="position">نوک</span></div>
 
- <div class="card">
-  <div class="number">09</div>
-  <h3>Erling Haaland</h3>
-  <span class="position">نوک</span>
- </div>
+ <div class="card"><div class="number">09</div><h3>Erling Haaland</h3><span class="position">نوک</span></div>
 
  </div>
 </section>
@@ -444,11 +248,10 @@ footer p{color:#8199b6;margin-top:15px;font-size:12px}
  </div>
 
  <div class="kits">
-
   <div class="kit">
    <h3>FIRST KIT</h3>
    <p>مشکی و آبی الکتریکی</p>
-   <p>لباس اصلی KAM FC</p>
+   <p>لباس اصلی باشگاه</p>
   </div>
 
   <div class="kit">
@@ -468,7 +271,6 @@ footer p{color:#8199b6;margin-top:15px;font-size:12px}
    <p>سبز زمردی و مشکی</p>
    <p>لباس اختصاصی دروازه‌بان</p>
   </div>
-
  </div>
 </section>
 
@@ -476,7 +278,8 @@ footer p{color:#8199b6;margin-top:15px;font-size:12px}
 
 <footer>
  <h2>KAM FC</h2>
- <p>2026 · DREAM BIG · PLAY HARD · WIN TOGETHER</p>
+ <p>1,000,000 FANS · 2026</p>
+ <p>DREAM BIG · PLAY HARD · WIN TOGETHER</p>
  <p>TOGETHER WE ARE STRONGER</p>
  <p>OFFICIAL CLUB WEBSITE</p>
 </footer>
